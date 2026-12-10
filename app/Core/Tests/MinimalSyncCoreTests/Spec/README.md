@@ -1,0 +1,1 @@
+Copies of `spec/vectors/vectors.json` and `spec/setup-prompt.md`, bundled with the tests so they also run on an iPhone. Do not edit them here. They come from the [minimal-sync-spec](https://github.com/lawrencebrown/minimal-sync-spec) repo.
