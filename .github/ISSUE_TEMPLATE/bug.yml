@@ -1,0 +1,40 @@
+name: Bug report
+description: Something in the app or the test receiver doesn't work.
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting. **Never paste health readings, your secret (`ms_…`) or a connect link with a code (`mc_…`).** Counts and error messages are enough.
+        Security problems go through private reporting instead: see SECURITY.md.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: What you did, what you expected, and what you saw instead. The exact message on screen helps most.
+    validations:
+      required: true
+  - type: dropdown
+    id: where
+    attributes:
+      label: Where
+      options:
+        - Connecting a receiver
+        - Choosing data types or the Health sheet
+        - Syncing (status screen)
+        - Background sync
+        - The test receiver (node-file)
+        - Building the app
+        - Something else
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: iPhone and iOS version
+      placeholder: iPhone 15, iOS 26.1 (or the simulator)
+  - type: input
+    id: agent
+    attributes:
+      label: Agent and where the receiver runs
+      description: If it's about a receiver your agent built.
+      placeholder: Codex, Cloudflare Workers
